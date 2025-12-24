@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Amor!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Surpresa Especial 🎉</h1>
+        <p>Hoje é um dia especial, e eu preparei algo só para você...</p>
+        <button id="startBtn">Começar a surpresa</button>
+
+        <div id="questions" class="hidden">
+            <p>1. Qual foi nosso momento mais divertido juntas?</p>
+            <input type="text" id="q1">
+
+            <p>2. Se você pudesse escolher um sonho para realizarmos, qual seria?</p>
+            <input type="text" id="q2">
+
+            <p>3. Escolha uma palavra que te define hoje:</p>
+            <input type="text" id="q3">
+
+            <button id="submitBtn">Ver minha mensagem</button>
+        </div>
+
+        <div id="message" class="hidden">
+            <h2>Para você, meu amor ❤️</h2>
+            <p id="finalMessage"></p>
+
+            <!-- Galeria de fotos -->
+            <div id="gallery" class="hidden">
+                <img src="images/foto1.jpg" alt="Foto 1" class="photo">
+                <img src="images/foto2.jpg" alt="Foto 2" class="photo">
+                <img src="images/foto3.jpg" alt="Foto 3" class="photo">
+            </div>
+        </div>
+    </div>
+
+    <!-- Música de fundo -->
+    <audio id="bgMusic" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
